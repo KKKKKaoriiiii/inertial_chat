@@ -1,0 +1,25 @@
+{
+    "name": "inertial_chat",
+    "display_name": "惰性思考",
+    "version": "1.0.0",
+    "description": "在群聊中根据 Bot 的参与状态动态调整检查频率，降低未参与时的资源消耗。",
+    "author": "KKKKKaoriiiii",
+    "categories": ["chat", "tool", "moderation"],
+    "tags": ["频率控制", "token节省", "group_chat"],
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "event_handler",
+            "component_name": "inertial_chat_handler",
+            "dependencies": [],
+            "enabled": true
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "python_dependencies": [],
+    "dependencies_required": true
+}
